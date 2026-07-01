@@ -1,0 +1,80 @@
+export const hydrationOptions = [
+  {
+    id: 1,
+    name: 'Water',
+    text: 'Stay hydrated with plain water, essential for replenishing fluids and maintaining hydration. No calories, rich in hydration.',
+    img: require('../assets/images/hydrationMenu/water.jpg'),
+  },
+  {
+    id: 2,
+    name: 'Electrolyte Solutions',
+    text: 'Stay hydrated with plain water, essential for replenishing fluids and maintaining hydration. No calories, rich in hydration.',
+    img: require('../assets/images/hydrationMenu/electrolyte.jpg'),
+  },
+  {
+    id: 3,
+    name: 'Coconut Water',
+    text: 'Natural hydration with coconut water, rich in electrolytes like potassium and magnesium. Approximately 45-60 calories per serving, low in calories.',
+    img: require('../assets/images/hydrationMenu/coconutWater.jpg'),
+  },
+  {
+    id: 4,
+    name: 'Herbal Teas',
+    text: 'Enjoy a variety of herbal teas like peppermint, chamomile, or ginger for hydration and relaxation. No calories, hydrating and soothing.',
+    img: require('../assets/images/hydrationMenu/gerbalTea.jpg'),
+  },
+  {
+    id: 5,
+    name: 'Fruit Juices',
+    text: 'Choose 100% natural fruit juices such as orange, grapefruit, or pineapple for hydration and essential vitamins. Approximately 70-100 calories per serving, rich in vitamins.',
+    img: require('../assets/images/hydrationMenu/fruitJuice.jpg'),
+  },
+  {
+    id: 6,
+    name: 'Vegetable Juices',
+    text: 'Stay hydrated while getting your veggies with juices made from     cucumber, celery, or tomato. Approximately 50-70 calories per serving, enriched with vitamins and minerals.',
+    img: require('../assets/images/hydrationMenu/vegJuice.jpg'),
+  },
+  {
+    id: 7,
+    name: 'Soup',
+    text: 'Enjoy hydrating soups, particularly broth-based options with plenty of vegetables for added nutrients. Approximately 100-200 calories per serving, nutrient-rich and hydrating.',
+    img: require('../assets/images/hydrationMenu/vegSoup.jpg'),
+  },
+  {
+    id: 8,
+    name: 'Milk',
+    text: 'Whether dairy or plant-based, milk provides hydration along with essential nutrients like calcium and vitamin D. Approximately 80-150    calories per serving, rich in nutrients.',
+    img: require('../assets/images/hydrationMenu/milk.jpg'),
+  },
+  {
+    id: 9,
+    name: 'Smoothies',
+    text: 'Blend up a hydrating smoothie with water, coconut water, milk, or yogurt, packed with fruits and vegetables for added nutrition.     Approximately 150-300 calories per serving, nutrient-dense and     hydrating.',
+    img: require('../assets/images/hydrationMenu/smoothie.jpg'),
+  },
+  {
+    id: 10,
+    name: 'Sparkling Water',
+    text: 'Choose sparkling water as a refreshing and hydrating alternative to sugary sodas. No calories, carbonated and hydrating.',
+    img: require('../assets/images/hydrationMenu/sparklingWater.jpg'),
+  },
+  {
+    id: 11,
+    name: 'Fruit Infused Water',
+    text: 'Elevate plain water by infusing it with slices of fruits like lemon, lime, cucumber, or berries. No calories, adds a hint of flavor to hydration.',
+    img: require('../assets/images/hydrationMenu/fuitInfusedwater.jpg'),
+  },
+  {
+    id: 12,
+    name: 'Green Tea',
+    text: 'Opt for unsweetened green tea, which is hydrating and packed with antioxidants. No calories, boosts metabolism and aids in hydration.',
+    img: require('../assets/images/hydrationMenu/greentea.jpeg'),
+  },
+  {
+    id: 13,
+    name: 'Homemade Lemonade',
+    text: 'Make your own lemonade using fresh lemon juice, water, and a touch of honey or maple syrup for sweetness. Approximately 50-80 calories per serving, refreshing and hydrating.',
+    img: require('../assets/images/hydrationMenu/lemonade.jpeg'),
+  },
+];
